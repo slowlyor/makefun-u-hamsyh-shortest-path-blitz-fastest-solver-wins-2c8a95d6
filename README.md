@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/slowlyor/makefun-u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/rank.svg)](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
 [![reward](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/slowlyor/makefun-u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/reward.svg)](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
 
-Fastest exact shortest-path solver: Dijkstra once per distinct query source with exact integer distances, reading each case from /input/<id>.in and writing answers to /output/<id>.out.
+Fastest exact shortest-path solver: Dijkstra once per distinct query source with exact integer distances, reading each case from /input/<id>.in and writing answers to /output/<id>.out. Heap entries pack (distance, node) into a single int for faster comparisons, and when zero-weight edges are common they are settled immediately in a zero closure instead of going through the heap.
 
 ## Run it
 
